@@ -1,0 +1,588 @@
+{
+  "apps": [
+    {
+      "id": 1,
+      "title": "AI Image Generator",
+      "description": "Generate stunning images from text prompts using DALL-E",
+      "longDescription": "A powerful image generation tool that leverages OpenAI's DALL-E model to create high-quality images from text descriptions. Perfect for designers, content creators, and anyone looking to bring their ideas to visual life.",
+      "category": "Image Generation",
+      "tags": [
+        "AI",
+        "Image",
+        "OpenAI",
+        "DALL-E",
+        "Generation"
+      ],
+      "techStack": [
+        "React",
+        "Python",
+        "OpenAI"
+      ],
+      "author": "John Doe",
+      "stars": 245,
+      "forks": 32,
+      "views": 1250,
+      "deployments": 89,
+      "image": "https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=400&h=300&fit=crop",
+      "connector": "Replicate",
+      "lastUpdated": "2 days ago",
+      "license": "MIT",
+      "version": "1.2.0"
+    },
+    {
+      "id": 2,
+      "title": "Chat Assistant",
+      "description": "Intelligent chatbot powered by GPT-4 for customer support",
+      "longDescription": "A sophisticated chatbot solution built with GPT-4 that can handle customer inquiries, provide support, and engage in natural conversations. Easily customizable for different business needs.",
+      "category": "Chatbots",
+      "tags": [
+        "AI",
+        "Chat",
+        "GPT-4",
+        "Customer Support",
+        "NLP"
+      ],
+      "techStack": [
+        "React",
+        "Node.js",
+        "OpenAI"
+      ],
+      "author": "Jane Smith",
+      "stars": 189,
+      "forks": 28,
+      "views": 890,
+      "deployments": 67,
+      "image": "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?w=400&h=300&fit=crop",
+      "connector": "HuggingFace",
+      "lastUpdated": "1 week ago",
+      "license": "MIT",
+      "version": "2.1.0"
+    },
+    {
+      "id": 3,
+      "title": "Code Reviewer",
+      "description": "Automated code review and suggestions using AI",
+      "longDescription": "An intelligent code review tool that analyzes your code for bugs, security issues, and best practices. Integrates seamlessly with GitHub and provides actionable feedback.",
+      "category": "Developer Tools",
+      "tags": [
+        "AI",
+        "Code",
+        "Review",
+        "GitHub",
+        "Development"
+      ],
+      "techStack": [
+        "React",
+        "Python",
+        "GitHub API"
+      ],
+      "author": "Dev Team",
+      "stars": 312,
+      "forks": 45,
+      "views": 1567,
+      "deployments": 123,
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=300&fit=crop",
+      "connector": "Cursor",
+      "lastUpdated": "3 days ago",
+      "license": "Apache-2.0",
+      "version": "1.5.2"
+    },
+    {
+      "id": 4,
+      "title": "Voice Transcriber",
+      "description": "Real-time speech-to-text transcription with high accuracy",
+      "longDescription": "A powerful voice transcription tool using OpenAI's Whisper model. Supports multiple languages and provides real-time transcription with high accuracy.",
+      "category": "Audio Processing",
+      "tags": [
+        "AI",
+        "Audio",
+        "Transcription",
+        "Whisper",
+        "Speech"
+      ],
+      "techStack": [
+        "React",
+        "WebRTC",
+        "Whisper"
+      ],
+      "author": "Audio Labs",
+      "stars": 156,
+      "forks": 19,
+      "views": 678,
+      "deployments": 45,
+      "image": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?w=400&h=300&fit=crop",
+      "connector": "Replicate",
+      "lastUpdated": "5 days ago",
+      "license": "MIT",
+      "version": "1.0.3"
+    },
+    {
+      "id": 5,
+      "title": "Document Analyzer",
+      "description": "Extract insights and summaries from documents using AI",
+      "longDescription": "An intelligent document analysis tool that can extract key information, generate summaries, and answer questions about your documents using advanced NLP techniques.",
+      "category": "Document Processing",
+      "tags": [
+        "AI",
+        "Documents",
+        "Analysis",
+        "NLP",
+        "Summarization"
+      ],
+      "techStack": [
+        "Vue.js",
+        "Python",
+        "LangChain"
+      ],
+      "author": "Doc AI",
+      "stars": 203,
+      "forks": 34,
+      "views": 945,
+      "deployments": 78,
+      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=400&h=300&fit=crop",
+      "connector": "HuggingFace",
+      "lastUpdated": "1 day ago",
+      "license": "MIT",
+      "version": "1.3.1"
+    },
+    {
+      "id": 6,
+      "title": "Style Transfer",
+      "description": "Apply artistic styles to your photos using neural networks",
+      "longDescription": "Transform your photos with artistic styles using neural style transfer. Choose from various artistic styles or upload your own style reference to create unique artistic renditions.",
+      "category": "Image Processing",
+      "tags": [
+        "AI",
+        "Style",
+        "Art",
+        "Neural Networks",
+        "Image"
+      ],
+      "techStack": [
+        "React",
+        "TensorFlow",
+        "Python"
+      ],
+      "author": "Art AI",
+      "stars": 278,
+      "forks": 41,
+      "views": 1123,
+      "deployments": 95,
+      "image": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=400&h=300&fit=crop",
+      "connector": "Replicate",
+      "lastUpdated": "4 days ago",
+      "license": "MIT",
+      "version": "2.0.1"
+    },
+    {
+      "id": 7,
+      "title": "Video Summarizer",
+      "description": "Generate concise summaries of long videos using AI",
+      "longDescription": "Automatically extract key moments and generate summaries from long videos. Perfect for educational content, meetings, and entertainment videos.",
+      "category": "Video Processing",
+      "tags": [
+        "AI",
+        "Video",
+        "Summarization",
+        "Content",
+        "Analysis"
+      ],
+      "techStack": [
+        "React",
+        "Python",
+        "OpenAI"
+      ],
+      "author": "Video Tech",
+      "stars": 167,
+      "forks": 23,
+      "views": 789,
+      "deployments": 56,
+      "image": "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=400&h=300&fit=crop",
+      "connector": "HuggingFace",
+      "lastUpdated": "6 days ago",
+      "license": "MIT",
+      "version": "1.1.0"
+    },
+    {
+      "id": 8,
+      "title": "Sentiment Analyzer",
+      "description": "Analyze sentiment and emotions in text using advanced NLP",
+      "longDescription": "A comprehensive sentiment analysis tool that can detect emotions, sentiment polarity, and contextual meaning in text data. Great for social media monitoring and customer feedback analysis.",
+      "category": "Natural Language",
+      "tags": [
+        "AI",
+        "NLP",
+        "Sentiment",
+        "Emotions",
+        "Text Analysis"
+      ],
+      "techStack": [
+        "Python",
+        "Transformers",
+        "FastAPI"
+      ],
+      "author": "NLP Solutions",
+      "stars": 134,
+      "forks": 18,
+      "views": 567,
+      "deployments": 42,
+      "image": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop",
+      "connector": "HuggingFace",
+      "lastUpdated": "1 week ago",
+      "license": "Apache-2.0",
+      "version": "1.4.2"
+    },
+    {
+      "id": 9,
+      "title": "Object Detection API",
+      "description": "Real-time object detection and classification in images",
+      "longDescription": "High-performance object detection system using YOLO and other state-of-the-art models. Detect and classify multiple objects in images with bounding boxes and confidence scores.",
+      "category": "Computer Vision",
+      "tags": [
+        "AI",
+        "Computer Vision",
+        "Object Detection",
+        "YOLO",
+        "Classification"
+      ],
+      "techStack": [
+        "Python",
+        "PyTorch",
+        "OpenCV"
+      ],
+      "author": "Vision Labs",
+      "stars": 298,
+      "forks": 52,
+      "views": 1456,
+      "deployments": 134,
+      "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&h=300&fit=crop",
+      "connector": "Replicate",
+      "lastUpdated": "2 days ago",
+      "license": "MIT",
+      "version": "2.3.0"
+    },
+    {
+      "id": 10,
+      "title": "Data Insights Dashboard",
+      "description": "AI-powered analytics and insights from your data",
+      "longDescription": "Transform raw data into actionable insights with automated analysis, trend detection, and predictive modeling. Supports various data formats and provides interactive visualizations.",
+      "category": "Data Analysis",
+      "tags": [
+        "AI",
+        "Analytics",
+        "Data Science",
+        "Insights",
+        "Visualization"
+      ],
+      "techStack": [
+        "React",
+        "Python",
+        "Pandas",
+        "Plotly"
+      ],
+      "author": "Data Wizards",
+      "stars": 221,
+      "forks": 37,
+      "views": 1034,
+      "deployments": 87,
+      "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
+      "connector": "Custom",
+      "lastUpdated": "3 days ago",
+      "license": "MIT",
+      "version": "1.6.1"
+    },
+    {
+      "id": 11,
+      "title": "Music Generator",
+      "description": "Create original music compositions using AI",
+      "longDescription": "Generate unique musical compositions in various genres using advanced AI models. Perfect for content creators, game developers, and music enthusiasts.",
+      "category": "Audio Processing",
+      "tags": [
+        "AI",
+        "Music",
+        "Generation",
+        "Audio",
+        "Composition"
+      ],
+      "techStack": [
+        "Python",
+        "TensorFlow",
+        "Music21"
+      ],
+      "author": "Music AI",
+      "stars": 189,
+      "forks": 29,
+      "views": 823,
+      "deployments": 63,
+      "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=400&h=300&fit=crop",
+      "connector": "Replicate",
+      "lastUpdated": "1 week ago",
+      "license": "Creative Commons",
+      "version": "1.2.3"
+    },
+    {
+      "id": 12,
+      "title": "Language Translator",
+      "description": "Multi-language translation with context awareness",
+      "longDescription": "Advanced translation system supporting 100+ languages with context-aware translations, idiom handling, and cultural nuance preservation.",
+      "category": "Natural Language",
+      "tags": [
+        "AI",
+        "Translation",
+        "Languages",
+        "NLP",
+        "Multilingual"
+      ],
+      "techStack": [
+        "React",
+        "Python",
+        "Transformers"
+      ],
+      "author": "Global Translate",
+      "stars": 267,
+      "forks": 43,
+      "views": 1289,
+      "deployments": 156,
+      "image": "https://images.unsplash.com/photo-1526554850534-7c78330d5f90?w=400&h=300&fit=crop",
+      "connector": "HuggingFace",
+      "lastUpdated": "4 days ago",
+      "license": "MIT",
+      "version": "2.1.4"
+    },
+    {
+      "id": 13,
+      "title": "Face Recognition System",
+      "description": "Secure face detection and recognition for authentication",
+      "longDescription": "Enterprise-grade face recognition system with liveness detection, anti-spoofing measures, and privacy-first design. Perfect for security applications.",
+      "category": "Computer Vision",
+      "tags": [
+        "AI",
+        "Face Recognition",
+        "Security",
+        "Authentication",
+        "Biometrics"
+      ],
+      "techStack": [
+        "Python",
+        "OpenCV",
+        "TensorFlow"
+      ],
+      "author": "SecureVision",
+      "stars": 345,
+      "forks": 67,
+      "views": 1876,
+      "deployments": 203,
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=300&fit=crop",
+      "connector": "Custom",
+      "lastUpdated": "1 day ago",
+      "license": "Commercial",
+      "version": "3.0.2"
+    },
+    {
+      "id": 14,
+      "title": "Email Assistant",
+      "description": "AI-powered email composition and management",
+      "longDescription": "Smart email assistant that helps compose professional emails, manages your inbox, suggests responses, and automates routine email tasks.",
+      "category": "Productivity",
+      "tags": [
+        "AI",
+        "Email",
+        "Productivity",
+        "Automation",
+        "Communication"
+      ],
+      "techStack": [
+        "React",
+        "Node.js",
+        "OpenAI"
+      ],
+      "author": "Productivity Pro",
+      "stars": 178,
+      "forks": 25,
+      "views": 734,
+      "deployments": 89,
+      "image": "https://images.unsplash.com/photo-1596526131083-e8c633c948d2?w=400&h=300&fit=crop",
+      "connector": "Cursor",
+      "lastUpdated": "5 days ago",
+      "license": "MIT",
+      "version": "1.3.7"
+    },
+    {
+      "id": 15,
+      "title": "Stock Price Predictor",
+      "description": "AI-driven stock market analysis and prediction",
+      "longDescription": "Advanced machine learning models for stock price prediction, market trend analysis, and investment insights. Includes risk assessment and portfolio optimization.",
+      "category": "Finance",
+      "tags": [
+        "AI",
+        "Finance",
+        "Stocks",
+        "Prediction",
+        "Investment"
+      ],
+      "techStack": [
+        "Python",
+        "Scikit-learn",
+        "Pandas",
+        "React"
+      ],
+      "author": "FinTech AI",
+      "stars": 423,
+      "forks": 89,
+      "views": 2134,
+      "deployments": 267,
+      "image": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=400&h=300&fit=crop",
+      "connector": "Custom",
+      "lastUpdated": "2 days ago",
+      "license": "Proprietary",
+      "version": "2.4.1"
+    },
+    {
+      "id": 16,
+      "title": "Recipe Generator",
+      "description": "Create personalized recipes based on ingredients and preferences",
+      "longDescription": "AI chef that creates custom recipes based on available ingredients, dietary restrictions, cuisine preferences, and nutritional goals.",
+      "category": "Lifestyle",
+      "tags": [
+        "AI",
+        "Food",
+        "Recipes",
+        "Cooking",
+        "Nutrition"
+      ],
+      "techStack": [
+        "Vue.js",
+        "Python",
+        "NLP"
+      ],
+      "author": "Chef AI",
+      "stars": 156,
+      "forks": 22,
+      "views": 678,
+      "deployments": 45,
+      "image": "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&h=300&fit=crop",
+      "connector": "HuggingFace",
+      "lastUpdated": "1 week ago",
+      "license": "MIT",
+      "version": "1.1.8"
+    },
+    {
+      "id": 17,
+      "title": "Workout Planner",
+      "description": "Personalized fitness routines powered by AI",
+      "longDescription": "Create customized workout plans based on fitness goals, available equipment, time constraints, and physical capabilities. Includes progress tracking and adaptive planning.",
+      "category": "Health & Fitness",
+      "tags": [
+        "AI",
+        "Fitness",
+        "Health",
+        "Workout",
+        "Planning"
+      ],
+      "techStack": [
+        "React Native",
+        "Python",
+        "TensorFlow"
+      ],
+      "author": "FitTech",
+      "stars": 234,
+      "forks": 38,
+      "views": 1123,
+      "deployments": 156,
+      "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop",
+      "connector": "Custom",
+      "lastUpdated": "3 days ago",
+      "license": "MIT",
+      "version": "1.5.3"
+    },
+    {
+      "id": 18,
+      "title": "Resume Builder AI",
+      "description": "Create professional resumes with AI assistance",
+      "longDescription": "Intelligent resume builder that optimizes content for ATS systems, suggests improvements, and tailors resumes for specific job applications.",
+      "category": "Productivity",
+      "tags": [
+        "AI",
+        "Resume",
+        "Career",
+        "Jobs",
+        "Professional"
+      ],
+      "techStack": [
+        "React",
+        "Node.js",
+        "OpenAI"
+      ],
+      "author": "Career Boost",
+      "stars": 289,
+      "forks": 47,
+      "views": 1456,
+      "deployments": 234,
+      "image": "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=400&h=300&fit=crop",
+      "connector": "Lovable",
+      "lastUpdated": "2 days ago",
+      "license": "Freemium",
+      "version": "2.2.1"
+    },
+    {
+      "id": 19,
+      "title": "Plant Disease Detector",
+      "description": "Identify plant diseases from photos using computer vision",
+      "longDescription": "Agricultural AI tool that identifies plant diseases, pests, and nutrient deficiencies from photos. Provides treatment recommendations and prevention tips.",
+      "category": "Agriculture",
+      "tags": [
+        "AI",
+        "Agriculture",
+        "Plants",
+        "Disease Detection",
+        "Computer Vision"
+      ],
+      "techStack": [
+        "Python",
+        "PyTorch",
+        "FastAPI",
+        "React"
+      ],
+      "author": "AgriTech Solutions",
+      "stars": 167,
+      "forks": 28,
+      "views": 789,
+      "deployments": 67,
+      "image": "https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=400&h=300&fit=crop",
+      "connector": "Replicate",
+      "lastUpdated": "6 days ago",
+      "license": "Open Source",
+      "version": "1.3.2"
+    },
+    {
+      "id": 20,
+      "title": "Social Media Scheduler",
+      "description": "AI-optimized social media content scheduling and analytics",
+      "longDescription": "Smart social media management tool that optimizes posting times, suggests content improvements, and provides detailed analytics across multiple platforms.",
+      "category": "Marketing",
+      "tags": [
+        "AI",
+        "Social Media",
+        "Marketing",
+        "Scheduling",
+        "Analytics"
+      ],
+      "techStack": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "Python"
+      ],
+      "author": "Social AI",
+      "stars": 312,
+      "forks": 56,
+      "views": 1567,
+      "deployments": 189,
+      "image": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&h=300&fit=crop",
+      "connector": "Custom",
+      "lastUpdated": "1 day ago",
+      "license": "MIT",
+      "version": "1.8.4"
+    }
+  ]
+}
